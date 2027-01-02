@@ -1,5 +1,5 @@
-// 一度読んだものを端末に残し、次から速く開く。版(1.5.0)が変わると入れ替える
-const NAME = 'crossroads-1.5.0', CORE = ['./', 'index.html', 'css/style.css', 'js/game.js', 'vendor/three.min.js'];
+// 一度読んだものを端末に残し、次から速く開く。版(1.6.0)が変わると入れ替える
+const NAME = 'crossroads-1.6.0', CORE = ['./', 'index.html', 'css/style.css', 'js/game.js', 'vendor/three.min.js'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('crossroads-') && k !== NAME).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
