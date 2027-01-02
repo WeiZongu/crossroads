@@ -1,4 +1,4 @@
-クロスロード / Crossroads  1.6.0
+クロスロード / Crossroads  1.7.0
 
 (C) 2026 作者。無断での再配布・改変・販売はご遠慮ください。
 All rights reserved. Please do not redistribute, modify or sell.
